@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ari's Space</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ELEMENTO DE ÁUDIO -->
+    <audio id="bg-music" src="https://soundhelix.com" loop></audio>
+
+    <!-- CONTAINER DOS PUDINS CAINDO -->
+    <div class="pudding-rain" aria-hidden="true">
+        <span class="pudding">🍮</span>
+        <span class="pudding">🍮</span>
+        <span class="pudding">🍮</span>
+        <span class="pudding">🍮</span>
+        <span class="pudding">🍮</span>
+        <span class="pudding">🍮</span>
+        <span class="pudding">🍮</span>
+        <span class="pudding">🍮</span>
+        <span class="pudding">🍮</span>
+        <span class="pudding">🍮</span>
+    </div>
+
+    <!-- Container centralizado que segura todo o "Carrd" do layout -->
+    <div class="carrd-frame">
+
+        <!-- Topo: URL / Título Principal -->
+        <header class="carrd-header">
+            <span class="star-icon">✿</span>
+            <h1 class="site-title">Ari</h1>
+            <span class="star-icon">✿</span>
+        </header>
+
+        <!-- Bloco de Boas-vindas (Welcome) -->
+        <section class="welcome-block">
+            <div class="profile-container">
+                <img src="https://i.pinimg.com/736x/8c/e2/18/8ce218600916e651c1e400440b8ce9cc.jpg" alt="Profile"
+                    class="avatar-img">
+            </div>
+            <h2 class="welcome-text">Welcome</h2>
+        </section>
+
+        <!-- Menu de Navegação com os links de rolagem instalados -->
+        <nav class="navigation-menu">
+            <a href="#bloco-geral" class="nav-tab">general</a>
+            <a href="#bloco-trades" class="nav-tab">trades</a>
+            <a href="#bloco-sales" class="nav-tab">sales</a>
+            <a href="#bloco-gos" class="nav-tab">gos!</a>
+        </nav>
+
+        <!-- Área de Conteúdo Principal -->
+        <main class="content-area">
+
+            <!-- Coluna da Esquerda: Imagens dos Doces Empilhadas -->
+            <div class="left-image-stack">
+                <div class="pastry-item"><img
+                        src="https://i.pinimg.com/736x/81/2a/59/812a5926bd9b2a476517db8a24b1c591.jpg" alt="Pastry 1">
+                </div>
+                <div class="pastry-item"><img
+                        src="https://i.pinimg.com/736x/c7/45/9f/c7459f47d8382fbf958a52599fad3823.jpg" alt="Pastry 2">
+                </div>
+                <div class="pastry-item"><img
+                        src="https://i.pinimg.com/1200x/87/f6/ef/87f6efe26187e026fa2fdac71e86b0b9.jpg" alt="Pastry 3">
+                </div>
+                <div class="pastry-item"><img
+                        src="https://i.pinimg.com/736x/2e/e6/0e/2ee60ee284aeffbe469da3b90d7c6421.jpg" alt="Pastry 3">
+                </div>
+            </div>
+
+            <!-- Coluna da Direita: Blocos de Texto com IDs para a rolagem -->
+            <div class="right-text-content">
+
+                <!-- ID Geral adicionado aqui -->
+                <div id="bloco-geral" class="text-block-top">
+                    <p class="info-title">About me!</p>
+                    <p class="info-text-dark">info info info info info info info info info info info info info info info
+                        info info info info info info info info info info info info info info info</p>
+                    <p class="info-text-pink">info info info info info info info info info info info info info info info
+                        info info info info info info info info info info info info info info info</p>
+                </div>
+
+                <!-- Título Grande Cursivo Lateral ("Gos!") e Mascote Central -->
+                <!-- ID Gos adicionado aqui -->
+                <div id="bloco-gos" class="center-mascot-row">
+                    <h3 class="side-cursive-title">Gos!</h3>
+                    <div class="mascot-box">
+                        <!-- Ícone do Lego Marvel adicionado conforme solicitado -->
+                        <img src="https://i.pinimg.com/originals/50/c7/03/50c7037b50fdb9b7741a6b0c5319c6e3.gif"
+                            alt="Lego Marvel Icon">
+                    </div>
+                </div>
+
+                <!-- ID Trades adicionado aqui -->
+                <div id="bloco-trades" class="text-block-middle">
+                    <p class="info-title">Infos+ !</p>
+                    <p class="info-text-dark">info info info info info info info info info info info info info info info
+                        info info info info info info info info info info info info info info info</p>
+                    <p class="info-text-pink">info info info info info info info info info info info info info info info
+                        info info info info info info info info info info info info info info info</p>
+                </div>
+
+                <!-- ID Sales adicionado aqui -->
+                <div id="bloco-sales" class="text-block-bottom">
+                    <p class="info-text-pink">info info info info info info info info info info info info info info info
+                        info info info info info info info info info info info info info info info</p>
+                    <p class="info-text-dark">info info info info info info info info info info info info info info info
+                        info info info info info info info info info info info info info info info</p>
+                </div>
+
+            </div>
+        </main>
+        <form action="https://formspree.io/f/maqrkooy" method="POST">
+            <label>
+                Your email:
+                <input type="email" name="email">
+            </label>
+            <label>
+                Your message:
+                <textarea name="message"></textarea>
+            </label>
+            <!-- your other form fields go here -->
+            <button type="submit">Send</button>
+        </form>
+        <!-- Barra de Ícones de Redes Sociais no Rodapé -->
+        <footer class="carrd-footer">
+            <div class="social-icons">
+                <a href="#" class="icon-link">✉️</a>
+                <a href="#" class="icon-link">🕊️</a>
+                <a href="#" class="icon-link">❤️</a>
+            </div>
+            <div class="credits-text">( Made with Carrd )</div>
+        </footer>
+
+    </div>
+
+    <!-- Script para iniciar a música -->
+    <script>
+        document.addEventListener('click', function () {
+            var audio = document.getElementById('bg-music');
+            if (audio.paused) {
+                audio.play().catch(function (error) {
+                    console.log("Autoplay bloqueado pelo navegador.");
+                });
+            }
+        }, { once: true });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,280 @@
+/* Configuração Geral - Fundo Quadriculado Pastel */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #ffe4e1; /* Rosa claro pastel */
+    /* Criação do padrão xadrez diagonal clássico de fundo */
+    background-image: linear-gradient(45deg, #fff0f5 25%, transparent 25%), 
+                      linear-gradient(-45deg, #fff0f5 25%, transparent 25%), 
+                      linear-gradient(45deg, transparent 75%, #fff0f5 75%), 
+                      linear-gradient(-45deg, transparent 75%, #fff0f5 75%);
+    background-size: 40px 40px;
+    background-position: 0 0, 0 20px, 20px -20px, -20px 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Alinha por cima para o início da página */
+    font-family: 'Fredoka', sans-serif;
+    overflow-y: auto; /* ATIVADO: Permite a rolagem vertical na tela */
+    scroll-behavior: smooth; /* ATIVADO: Faz a rolagem deslizar suavemente */
+    padding-top: 40px;
+    padding-bottom: 40px;
+    box-sizing: border-box;
+    position: relative;
+}
+
+/* ================= BARRA DE ROLAGEM PERSONALIZADA (MARROM NAVEGADOR) ================= */
+::-webkit-scrollbar {
+    width: 12px;
+}
+::-webkit-scrollbar-track {
+    background: #dfc5a6; 
+    border-left: 2px solid #5c3a21; 
+}
+::-webkit-scrollbar-thumb {
+    background-color: #7a4f30; 
+    border-radius: 10px; 
+    border: 2px solid #dfc5a6; 
+}
+::-webkit-scrollbar-thumb:hover {
+    background-color: #ffb6c1; 
+}
+
+/* ================= EFEITO: CHUVA DE PUDINS FOFOS ================= */
+.pudding-rain {
+    position: fixed; /* Fica fixo no fundo enquanto a tela rola */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1; 
+    pointer-events: none; 
+}
+.pudding {
+    position: absolute;
+    top: -50px;
+    font-size: 32px;
+    opacity: 0.65; 
+    animation: fall linear infinite;
+}
+.pudding:nth-child(1) { left: 5%; animation-duration: 8s; animation-delay: 0s; }
+.pudding:nth-child(2) { left: 15%; animation-duration: 11s; animation-delay: 2s; }
+.pudding:nth-child(3) { left: 25%; animation-duration: 9s; animation-delay: 4s; }
+.pudding:nth-child(4) { left: 35%; animation-duration: 12s; animation-delay: 1s; }
+.pudding:nth-child(5) { left: 45%; animation-duration: 7s; animation-delay: 5s; }
+.pudding:nth-child(6) { left: 55%; animation-duration: 10s; animation-delay: 3s; }
+.pudding:nth-child(7) { left: 68%; animation-duration: 8s; animation-delay: 6s; }
+.pudding:nth-child(8) { left: 78%; animation-duration: 11s; animation-delay: 1s; }
+.pudding:nth-child(9) { left: 88%; animation-duration: 9s; animation-delay: 4s; }
+.pudding:nth-child(10) { left: 95%; animation-duration: 13s; animation-delay: 2s; }
+
+@keyframes fall {
+    0% { transform: translateY(0) rotate(0deg); }
+    100% { transform: translateY(105vh) rotate(360deg); }
+}
+
+/* ================= PAINEL DO CARRD PRINCIPAL ================= */
+.carrd-frame {
+    width: 880px;
+    background: #dfc5a6; 
+    border: 6px solid #5c3a21; 
+    border-radius: 24px;
+    box-shadow: 0 12px 28px rgba(92, 58, 33, 0.3);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 2; /* Fica por cima da chuva de pudins */
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Cabeçalho Superior */
+.carrd-header {
+    background-color: #5c3a21;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 3px dashed #dfc5a6;
+}
+.site-title {
+    margin: 0;
+    font-family: 'Courier New', monospace;
+    font-size: 24px;
+    color: #ffffff;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.star-icon {
+    color: #ffb6c1;
+    font-size: 18px;
+}
+
+/* Seção de Boas-Vindas */
+.welcome-block {
+    background-color: #7a4f30; 
+    background-image: radial-gradient(#5c3a21 20%, transparent 20%);
+    background-size: 12px 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 4px solid #5c3a21;
+}
+.profile-container {
+    width: 90px;
+    height: 90px;
+    border: 4px solid #ffffff;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #5c3a21;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+.avatar-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.welcome-text {
+    margin: 0;
+    font-family: 'Pacifico', cursive;
+    font-size: 42px;
+    color: #ffffff;
+    text-shadow: 3px 3px 0px #5c3a21;
+}
+
+/* Menu de Abas */
+.navigation-menu {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    background-color: #5c3a21;
+    padding: 4px 8px 8px 8px;
+    gap: 6px;
+}
+.nav-tab {
+    background: #ffffff;
+    border: 2px solid #5c3a21;
+    border-radius: 14px;
+    text-align: center;
+    padding: 6px 0;
+    color: #7a4f30;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 18px;
+    font-family: 'Caveat', cursive;
+    box-shadow: inset 0 -3px 0px rgba(92, 58, 33, 0.15);
+}
+.nav-tab:hover {
+    background: #fff0f5;
+    color: #ffb6c1;
+}
+
+/* Área de Conteúdo Dividida */
+.content-area {
+    display: flex;
+    padding: 20px 15px;
+    background-color: #ffffff; 
+    gap: 15px;
+}
+
+.left-image-stack {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+.pastry-item {
+    border: 2px dashed #7a4f30;
+    padding: 4px;
+    border-radius: 12px;
+    background-color: #fff0f5;
+}
+
+.right-text-content {
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+/* Margem interna para criar um espaço de respiro nos blocos ao rolar */
+.text-block-top, .text-block-middle, .text-block-bottom {
+    scroll-margin-top: 20px; 
+    margin-bottom: 10px;
+}
+
+.info-title {
+    margin: 0 0 4px 0;
+    font-weight: bold;
+    color: #5c3a21;
+    font-size: 13px;
+}
+.info-text-dark {
+    margin: 0 0 4px 0;
+    color: #4a4a4a;
+}
+.info-text-pink {
+    margin: 0 0 6px 0;
+    color: #ffb6c1;
+    font-weight: 600;
+}
+
+.center-mascot-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+    scroll-margin-top: 20px;
+}
+.side-cursive-title {
+    margin: 0;
+    font-family: 'Pacifico', cursive;
+    font-size: 36px;
+    color: #dfc5a6;
+    text-shadow: 2px 2px 0px #5c3a21;
+}
+.mascot-box {
+    background: #ffffff;
+    border: 1px dotted #ffffff;
+    padding: 4px;
+    border-radius: 8px;
+    max-width: 120px;
+}
+
+/* Rodapé Final */
+.carrd-footer {
+    background-color: #5c3a21;
+    background-image: radial-gradient(#7a4f30 20%, transparent 20%);
+    background-size: 12px 12px;
+    padding: 15px;
+    text-align: center;
+    border-top: 3px dashed #dfc5a6;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+.icon-link {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+}
+.credits-text {
+    font-size: 11px;
+    color: #dfc5a6;
+    font-family: monospace;
+}
