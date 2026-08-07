@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 
 <head>
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ari's Space</title>
@@ -9,23 +10,36 @@
     <link href="https://googleapis.com" rel="stylesheet">
 </head>
 
-<body>
+<!-- A classe 'segunda-pagina' ativa a personalização visual que você colocou no CSS -->
+
+<body class="segunda-pagina">
 
     <!-- ELEMENTO DE ÁUDIO -->
     <audio id="bg-music" src="https://soundhelix.com" loop></audio>
 
     <!-- CONTAINER DOS PUDINS CAINDO -->
     <div class="pudding-rain" aria-hidden="true">
-        <span class="pudding">🍮</span>
-        <span class="pudding">🍮</span>
-        <span class="pudding">🍮</span>
-        <span class="pudding">🍮</span>
-        <span class="pudding">🍮</span>
-        <span class="pudding">🍮</span>
-        <span class="pudding">🍮</span>
-        <span class="pudding">🍮</span>
-        <span class="pudding">🍮</span>
-        <span class="pudding">🍮</span>
+        <span class="pudding"><img src="https://media.tenor.com/_bBuox6oSIMAAAAi/cheese-burger.gif"></span>
+        <span class="pudding"><img src="https://media.tenor.com/_bBuox6oSIMAAAAi/cheese-burger.gif"></span>
+        <span class="pudding"><img src="https://media.tenor.com/_bBuox6oSIMAAAAi/cheese-burger.gif"></span>
+        <span class="pudding"><img src="https://media.tenor.com/_bBuox6oSIMAAAAi/cheese-burger.gif"></span>
+        <span class="pudding"><img src="https://media.tenor.com/_bBuox6oSIMAAAAi/cheese-burger.gif"></span>
+        <span class="pudding"><img src="https://media.tenor.com/_bBuox6oSIMAAAAi/cheese-burger.gif"></span>
+        <span class="pudding"><img src="https://media.tenor.com/_bBuox6oSIMAAAAj/cheese-burger.gif"></span>
+        <span class="pudding"><img src="https://media.tenor.com/_bBuox6oSIMAAAAj/cheese-burger.gif"></span>
+        <span class="pudding"><img src="https://media.tenor.com/_bBuox6oSIMAAAAj/cheese-burger.gif"></span>
+        <span class="pudding"><img src="https://media.tenor.com/_bBuox6oSIMAAAAj/cheese-burger.gif"></span>
+        <span class="pudding"><img src="https://media.tenor.com/_bBuox6oSIMAAAAj/cheese-burger.gif"></span>
+        <span class="pudding"><img src="https://media.tenor.com/_bBuox6oSIMAAAAj/cheese-burger.gif"></span>
+        <span class="pudding"><img src="https://media.tenor.com/_bBuox6oSIMAAAAj/cheese-burger.gif"></span>
+        <span class="pudding"><img src="https://media.tenor.com/_bBuox6oSIMAAAAj/cheese-burger.gif"></span>
+        <span class="pudding"><img src="https://media.tenor.com/_bBuox6oSIMAAAAj/cheese-burger.gif"></span>
+        <span class="pudding"><img src="https://media.tenor.com/_bBuox6oSIMAAAAj/cheese-burger.gif"></span>
+        <span class="pudding"><img src="https://media.tenor.com/_bBuox6oSIMAAAAj/cheese-burger.gif"></span>
+        <span class="pudding"><img src="https://media.tenor.com/_bBuox6oSIMAAAAj/cheese-burger.gif"></span>
+        <span class="pudding"><img src="https://media.tenor.com/_bBuox6oSIMAAAAj/cheese-burger.gif"></span>
+        <span class="pudding"><img src="https://media.tenor.com/_bBuox6oSIMAAAAj/cheese-burger.gif"></span>
+
     </div>
 
     <!-- Container centralizado que segura todo o "Carrd" do layout -->
@@ -41,18 +55,19 @@
         <!-- Bloco de Boas-vindas (Welcome) -->
         <section class="welcome-block">
             <div class="profile-container">
-                <img src="https://i.pinimg.com/736x/8c/e2/18/8ce218600916e651c1e400440b8ce9cc.jpg" alt="Profile"
+                <!-- 📸 SE QUISER MUDAR A FOTO DE PERFIL NESTA ABA, TROQUE A URL ABAIXO: -->
+                <img src="https://i.pinimg.com/1200x/3b/ce/5c/3bce5ccf3b6880ac98fd949e6779b69a.jpg" alt="Profile"
                     class="avatar-img">
             </div>
             <h2 class="welcome-text">Welcome</h2>
         </section>
 
-        <!-- Menu de Navegação com os links de rolagem instalados -->
+        <!-- Menu de Navegação configurado para as páginas físicas -->
         <nav class="navigation-menu">
-            <a href="#bloco-geral" class="nav-tab">general</a>
-            <a href="#bloco-trades" class="nav-tab">trades</a>
-            <a href="#bloco-sales" class="nav-tab">sales</a>
-            <a href="#bloco-gos" class="nav-tab">gos!</a>
+            <a href="index.html" class="nav-tab">general</a>
+            <a href="marvel.html" class="nav-tab active-page">Marvel</a>
+            <a href="#" class="nav-tab">Like</a>
+            <a href="#" class="nav-tab">Music</a>
         </nav>
 
         <!-- Área de Conteúdo Principal -->
@@ -60,96 +75,127 @@
 
             <!-- Coluna da Esquerda: Imagens dos Doces Empilhadas -->
             <div class="left-image-stack">
+                <!-- 📸 SE QUISER ALTERAR AS IMAGENS DA ESQUERDA SÓ NESTA PÁGINA, MUDE AS URLS ABAIXO: -->
                 <div class="pastry-item"><img
-                        src="https://i.pinimg.com/736x/81/2a/59/812a5926bd9b2a476517db8a24b1c591.jpg" alt="Pastry 1">
+                        src="https://i.pinimg.com/736x/e2/0e/91/e20e91512cda289756cb246e70a6aae4.jpg" alt="Pastry 1">
                 </div>
                 <div class="pastry-item"><img
-                        src="https://i.pinimg.com/736x/c7/45/9f/c7459f47d8382fbf958a52599fad3823.jpg" alt="Pastry 2">
+                        src="https://i.pinimg.com/originals/4b/ae/6b/4bae6b8af3b9e8a81ac487c7580c6aa9.gif"
+                        alt="Pastry 2">
                 </div>
                 <div class="pastry-item"><img
-                        src="https://i.pinimg.com/1200x/87/f6/ef/87f6efe26187e026fa2fdac71e86b0b9.jpg" alt="Pastry 3">
+                        src="https://i.pinimg.com/originals/fb/21/0e/fb210e3f1fe8d96abcf12a2d978a45b8.gif"
+                        alt="Pastry 3">
                 </div>
                 <div class="pastry-item"><img
-                        src="https://i.pinimg.com/736x/2e/e6/0e/2ee60ee284aeffbe469da3b90d7c6421.jpg" alt="Pastry 3">
+                        src="https://i.pinimg.com/originals/c1/3b/b6/c13bb600333e09b588459df7d56814f3.gif"
+                        alt="Pastry 4">
                 </div>
             </div>
 
-            <!-- Coluna da Direita: Blocos de Texto com IDs para a rolagem -->
+            <!-- Coluna da Direita: Seus blocos de texto originais 100% mantidos -->
             <div class="right-text-content">
 
-                <!-- ID Geral adicionado aqui -->
                 <div id="bloco-geral" class="text-block-top">
                     <p class="info-title">About me!</p>
-                    <p class="info-text-dark">info info info info info info info info info info info info info info info
-                        info info info info info info info info info info info info info info info</p>
-                    <p class="info-text-pink">info info info info info info info info info info info info info info info
-                        info info info info info info info info info info info info info info info</p>
+                    <p class="info-text-dark">Bom eu gosto mto de assistir filmes e séries da Marvel, eu posso assistir
+                        umas mil vezes toda a cronologia e nunca vou enjoar. Meus personagens favoritos são o Dr
+                        Estranho, Marc Spector, Rocket, Thor e o Capitão América. Eu amo muito todos os personagens, mas
+                        se eu tivesse que escolher só um, eu ficaria com o Marc Spector. Tambem gosto muito de Avatar,
+                        os dois na vdd, Avatar e Avatar Aaang, meu personagem favorito de cada é, o Neteyam de Avatar, e
+                        Toph de Avatar the last Airbender</p>
+                    <p class="info-text-pink">Gosto bastante de frango empanado e picante, AMO coxinha de frango, tipo é
+                        a melhor coisa do mundo. Amo tomar sorvete de chocolate e morango. Adoro comer maracuja, é minha
+                        fruta preferida. Eu não gosto de chips, o unico que me agrada minimamente é o Lays original,
+                        fora isso eu n consigo nem ver o pacote q sinto nojo, mais ainda se for cheetos, odeio dms. Eu
+                        adoro os animais, meus favoritos são a raposa, o gato, amo dms os gatos, teria 50 gatos se
+                        pudesse, amo pandasss, acho eles mto fofos. Adoro pinguins, são mto engraçadinhos e fofos, tbm
+                        gosto mto mas mtooo de guaxinims, meu sonho e poder ter um.
+                    </p>
                 </div>
 
-                <!-- Título Grande Cursivo Lateral ("Gos!") e Mascote Central -->
-                <!-- ID Gos adicionado aqui -->
                 <div id="bloco-gos" class="center-mascot-row">
-                    <h3 class="side-cursive-title">Gos!</h3>
+                    <h3 class="side-cursive-title"> ˵◝ ⩊ ◜˵!</h3>
                     <div class="mascot-box">
-                        <!-- Ícone do Lego Marvel adicionado conforme solicitado -->
-                        <img src="https://i.pinimg.com/originals/50/c7/03/50c7037b50fdb9b7741a6b0c5319c6e3.gif"
+                        <!-- 📸 SE QUISER MUDAR O GIF DO LEGO MARVEL SÓ NESTA PÁGINA, MUDE A URL ABAIXO: -->
+                        <img src="https://i.pinimg.com/originals/08/4d/00/084d002d9d1da43e0925e0b2838ad7d1.gif"
                             alt="Lego Marvel Icon">
                     </div>
                 </div>
 
-                <!-- ID Trades adicionado aqui -->
-                <div id="bloco-trades" class="text-block-middle">
+                <div id="bloco-marvel" class="text-block-middle">
                     <p class="info-title">Infos+ !</p>
-                    <p class="info-text-dark">info info info info info info info info info info info info info info info
-                        info info info info info info info info info info info info info info info</p>
-                    <p class="info-text-pink">info info info info info info info info info info info info info info info
-                        info info info info info info info info info info info info info info info</p>
+                    <p class="info-text-dark">Minhas bandas favoritas são RadioHead, The neightbourhood, Chase Atlantic,
+                        Artic monkeys e Wave to earth</p>
+                    <p class="info-text-pink">Gosto muito de escutar The weeknd, Lana del Rey, Ariana Grande, Olivia
+                        Rodrigo, Joji, Mon lafarte, Enrique Iglesias e mtos mais, só q agr n tô lembrando de tudo. Posso
+                        ouvir todo tipo de musica, rock, pop, pagode, kpop, rap, trap, tudo tudo msm. Amo musicas em
+                        espanhol, ecuto geralmente Junior H, Fuerza Regida, Maluma e outros sksk. </p>
                 </div>
 
-                <!-- ID Sales adicionado aqui -->
                 <div id="bloco-sales" class="text-block-bottom">
-                    <p class="info-text-pink">info info info info info info info info info info info info info info info
-                        info info info info info info info info info info info info info info info</p>
-                    <p class="info-text-dark">info info info info info info info info info info info info info info info
+                    <p class="info-text-pink"> Gosto muito de assistir filmes da disney, tbm filmes de romance e
+                        comedia, faloq gosto de filmes de terror mas na vdd eu sou mto medrosa. Meus filmes favs são
+                        Avatar, A cinderella story, The notebook, Tarzan e Avengers: Age of ultron</p>
+                    <p class="info-text-brown">info info info info info info info info info info info info info info
+                        info
                         info info info info info info info info info info info info info info info</p>
                 </div>
 
             </div>
         </main>
-        <form action="https://formspree.io/f/maqrkooy" method="POST">
-            <label>
-                Your email:
-                <input type="email" name="email">
+
+        <form id="meu-form">
+            <div>
+                <label for="email">Digite seu email</label>
+                <input type="email" id="email" required>
+            </div>
+            <div>
+                <label for="message">Mande uma message:</label>
+                <textarea id="message" required></textarea>
+            </div>
             </label>
-            <label>
-                Your message:
-                <textarea name="message"></textarea>
-            </label>
-            <!-- your other form fields go here -->
             <button type="submit">Send</button>
         </form>
+        <p id="texto-post">Bem vindo a o meu blog</p>
+
         <!-- Barra de Ícones de Redes Sociais no Rodapé -->
         <footer class="carrd-footer">
             <div class="social-icons">
-                <a href="#" class="icon-link">✉️</a>
-                <a href="#" class="icon-link">🕊️</a>
-                <a href="#" class="icon-link">❤️</a>
+                <a href="#" class="icon-link">🐻</a>
+                <a href="#" class="icon-link">🍪</a>
+                <a href="#" class="icon-link">🍇</a>
             </div>
             <div class="credits-text">( Made with Carrd )</div>
         </footer>
 
     </div>
 
-    <!-- Script para iniciar a música -->
     <script>
-        document.addEventListener('click', function () {
-            var audio = document.getElementById('bg-music');
-            if (audio.paused) {
-                audio.play().catch(function (error) {
-                    console.log("Autoplay bloqueado pelo navegador.");
-                });
-            }
-        }, { once: true });
+        const form = document.getElementById('meu-form');
+        const textoPost = document.getElementById('texto-post');
+
+        form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            textoPost.innerText = "🤖 A IA está pensando...";
+
+            // Faz a requisição direto para o Webhook de PRODUÇÃO do n8n
+            const response = await fetch('https://ariling.app.n8n.cloud/webhook/7a7c390f-168e-4a0f-8221-cc4658fa2d40', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    email: document.getElementById('email').value,
+                    message: document.getElementById('message').value
+                })
+            });
+
+            // Pede para o navegador ler a resposta como texto puro
+            const text = await response.text();
+
+            // Substitui o texto pela resposta da IA!
+            textoPost.innerHTML = marked.parse(text);
+        });
     </script>
 
 </body>
