@@ -3,8 +3,8 @@ html, body {
     padding: 0;
     width: 100%;
     height: 100%;
-    background-color: #fff0f5;
-    background-image: url('https://i.pinimg.com/originals/fb/a3/18/fba318ca4cae113467473a486efe6510.gif');
+    background-color: #f7e6db; /* Bege claro de fundo */
+    background-image: url('https://pinimg.com');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -26,16 +26,16 @@ html, body {
     width: 12px;
 }
 ::-webkit-scrollbar-track {
-    background: #dfc5a6; 
-    border-left: 2px solid #bfe3f2; 
+    background: #e8d0bd; /* Bege médio das abas */
+    border-left: 2px solid #583318; /* Marrom escuro */
 }
 ::-webkit-scrollbar-thumb {
-    background-color: #40362f; 
+    background-color: #583318; /* Marrom escuro principal */
     border-radius: 10px; 
-    border: 2px solid #dfc5a6; 
+    border: 2px solid #e8d0bd; 
 }
 ::-webkit-scrollbar-thumb:hover {
-    background-color: #f3d8e5ea; 
+    background-color: #d1a891; /* Marrom claro/rosado ao passar o mouse */
 }
 
 /* ================= EFEITO: CHUVA DE PUDINS FOFOS ================= */
@@ -78,10 +78,10 @@ html, body {
 /* ================= PAINEL DO CARRD PRINCIPAL ================= */
 .carrd-frame {
     width: 880px;
-    background: #ffffff; 
-    border: 6px solid #bfe3f2; 
+    background: #fffcf9; /* Fundo interno esbranquiçado sutil */
+    border: 6px solid #583318; /* Borda externa marrom escura */
     border-radius: 24px;
-    box-shadow: 0 12px 28px rgb(238, 217, 242);
+    box-shadow: 0 12px 28px rgba(88, 51, 24, 0.15);
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -98,48 +98,48 @@ img {
 
 /* Cabeçalho Superior */
 .carrd-header {
-    background-color: #f0bdf0;
+    background-color: #e8d0bd; /* Fundo bege rosado do topo */
     padding: 10px;
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 15px;
-    border-bottom: 3px dashed #f0bdf0;
+    border-bottom: 3px dashed #583318; /* Pontilhado marrom */
 }
 .site-title {
     margin: 0;
     font-family: 'Courier New', monospace;
     font-size: 24px;
-    color: #ffffff;
+    color: #583318; /* Texto marrom escuro */
     font-weight: bold;
     letter-spacing: 1px;
 }
 .star-icon {
-    color: #ffb6c1;
+    color: #fca1b0; /* Detalhes em rosa suave */
     font-size: 18px;
 }
 
 /* Seção de Boas-Vindas */
 .welcome-block {
-    background-color: #fff0f5; 
-    background-image: url('https://i.pinimg.com/originals/ba/ef/3d/baef3d95268c317b03f6f71a3c9d0b6f.gif'); 
+    background-color: #583318; /* Fundo marrom escuro do Welcome */
+    background-image: url('https://pinimg.com'); 
     background-size: cover; 
     background-position: center;
     padding: 20px;
     display: flex;
     align-items: center;
     gap: 20px;
-    border-bottom: 4px solid #bfe3f2;
+    border-bottom: 4px solid #583318;
 }
 
 
 .profile-container {
     width: 90px;
     height: 90px;
-    border: 4px solid #ffffff;
+    border: 4px solid #fffcf9;
     border-radius: 50%;
     overflow: hidden;
-    background-color: #fcd5fc;
+    background-color: #e8d0bd;
     box-shadow: 0 4px 8px rgba(0,0,0,0.15);
 }
 .avatar-img {
@@ -151,41 +151,41 @@ img {
     margin: 0;
     font-family: 'Pacifico', cursive;
     font-size: 42px;
-    color: #ffffff;
-    text-shadow: 3px 3px 0px #f49ff4;
+    color: #fffcf9; /* Texto Welcome branco/creme */
+    text-shadow: 3px 3px 0px #d1a891; /* Sombra marrom suave */
 }
 
 /* Menu de Abas */
 .navigation-menu {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    background-color: #bfe3f2;
+    background-color: #583318; /* Divisórias em marrom */
     padding: 4px 8px 8px 8px;
     gap: 6px;
 }
 .nav-tab {
-    background: #ffffff;
-    border: 2px solid #bfe3f2;
+    background: #e8d0bd; /* Fundo das abas texturizadas */
+    border: 2px solid #583318;
     border-radius: 14px;
     text-align: center;
     padding: 6px 0;
-    color: #40362f;
+    color: #583318; /* Texto marrom escuro */
     font-weight: bold;
     text-decoration: none;
     font-size: 18px;
     font-family: 'Caveat', cursive;
-    box-shadow: inset 0 -3px 0px rgba(92, 58, 33, 0.15);
+    box-shadow: inset 0 -3px 0px rgba(88, 51, 24, 0.15);
 }
 .nav-tab:hover {
-    background: #fff0f5;
-    color: #ffb6c1;
+    background: #fffcf9;
+    color: #fca1b0; /* Rosa ao passar o mouse */
 }
 
 /* Área de Conteúdo Dividida */
 .content-area {
     display: flex;
     padding: 20px 15px;
-    background-color: #ffffff; 
+    background-color: #fffcf9; 
     gap: 15px;
 }
 
@@ -197,10 +197,10 @@ img {
     align-items: center;
 }
 .pastry-item {
-    border: 2px dashed #7a4f30;
+    border: 2px dashed #583318;
     padding: 4px;
     border-radius: 12px;
-    background-color: #fff0f5;
+    background-color: #e8d0bd;
 }
 
 .right-text-content {
@@ -220,16 +220,16 @@ img {
 .info-title {
     margin: 0 0 4px 0;
     font-weight: bold;
-    color: #5c3a21;
+    color: #583318; /* Marrom dos títulos internos */
     font-size: 13px;
 }
 .info-text-dark {
     margin: 0 0 4px 0;
-    color: #4a4a4a;
+    color: #583318; /* Texto marrom principal */
 }
 .info-text-pink {
     margin: 0 0 6px 0;
-    color: #ffb6c1;
+    color: #fca1b0; /* Rosa para o texto de destaque "info info" */
     font-weight: 600;
 }
 
@@ -244,12 +244,12 @@ img {
     margin: 0;
     font-family: 'Pacifico', cursive;
     font-size: 36px;
-    color: #f0bdf0;
-    text-shadow: 2px 2px 0px #bfe3f2;
+    color: #e8d0bd; /* Título cursivo do conteúdo */
+    text-shadow: 2px 2px 0px #583318;
 }
 .mascot-box {
-    background: #ffffff;
-    border: 1px dotted #ffffff;
+    background: #fffcf9;
+    border: 1px dotted #583318;
     padding: 4px;
     border-radius: 8px;
     max-width: 120px;
@@ -257,12 +257,12 @@ img {
 
 /* Rodapé Final */
 .carrd-footer {
-    background-color:#caebf2;
-    background-image: radial-gradient(#f8f6f5 20%, transparent 20%);
+    background-color: #583318; /* Fundo marrom escuro das patinhas */
+    background-image: radial-gradient(#e8d0bd 20%, transparent 20%);
     background-size: 12px 12px;
     padding: 15px;
     text-align: center;
-    border-top: 3px dashed #f0bdf0;
+    border-top: 3px dashed #e8d0bd;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -273,18 +273,15 @@ img {
     gap: 15px;
 }
 .icon-link {
-    color: #ffffff;
+    color: #fffcf9;
     text-decoration: none;
     font-size: 18px;
 }
 .credits-text {
     font-size: 11px;
-    color: #dfc5a6;
+    color: #e8d0bd; /* Texto de créditos em bege */
     font-family: monospace;
 }
-
- Código CSS para colar no final do seu `style.css` atual
-Abra o seu arquivo **`style.css`**, vá até o final dele e cole estas novas regras. Elas estilizam as três colunas e bordas duplas pontilhadas usando as cores exatas da primeira página:
 
 ```css
 /* ====================================================
